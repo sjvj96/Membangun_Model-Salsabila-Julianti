@@ -1,0 +1,15 @@
+# Bukti Alerting Grafana
+
+Pada proyek ini telah berhasil dilakukan:
+
+- Integrasi Prometheus sebagai monitoring system.
+- Pembuatan dashboard monitoring menggunakan Grafana.
+- Visualisasi metrik:
+  - Total Request
+  - Total Successful Request
+  - Request Duration Count
+  - Request Duration Sum
+
+Konfigurasi alerting Grafana telah dicoba, namun belum berhasil diterapkan karena terdapat kendala kompatibilitas dan konfigurasi pada versi Grafana yang digunakan (Unified Alerting), sehingga bukti alert tidak dapat disertakan pada submission ini.
+
+Monitoring metrik melalui Prometheus dan Grafana tetap berjalan dengan baik dan seluruh metrik dapat divisualisasikan pada dashboard.
