@@ -1,0 +1,17 @@
+digest: 4768b1e4
+name: dataset
+profile: '{"num_rows": 6513, "num_elements": 91182}'
+schema: '{"mlflow_colspec": [{"type": "double", "name": "age", "required": true},
+  {"type": "double", "name": "workclass", "required": true}, {"type": "double", "name":
+  "fnlwgt", "required": true}, {"type": "double", "name": "education", "required":
+  true}, {"type": "double", "name": "education_num", "required": true}, {"type": "double",
+  "name": "marital_status", "required": true}, {"type": "double", "name": "occupation",
+  "required": true}, {"type": "double", "name": "relationship", "required": true},
+  {"type": "double", "name": "race", "required": true}, {"type": "double", "name":
+  "sex", "required": true}, {"type": "double", "name": "capital_gain", "required":
+  true}, {"type": "double", "name": "capital_loss", "required": true}, {"type": "double",
+  "name": "hours_per_week", "required": true}, {"type": "double", "name": "native_country",
+  "required": true}]}'
+source: '{"tags": {"mlflow.user": "ACER", "mlflow.source.name": "modelling.py", "mlflow.source.type":
+  "LOCAL"}}'
+source_type: code
